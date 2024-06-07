@@ -21,3 +21,5 @@ We hebben gekeken naar de huisstijl, verieuwen van de huisstijl, stickers, poste
 
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/9ebbc8e5-49f9-4b1e-94a3-5daadda91e45">
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/efd48c8c-cbb4-47b6-a751-fc0d467fd8e4">
+<img width="356" alt="Schermafbeelding 2024-06-07 om 19 06 03" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f04bbe3d-832a-4320-8b18-804fa4106a11">
+
