@@ -95,3 +95,7 @@ Kortom, de eindgebruikers van de website van IMPACT zijn een diverse groep mense
 - Instagram Live Sectie
 
 **Would**
+
+## Planning
+IMPACT heeft nog nooit eerder een applicatie gehad dus ben ik gelijk begonnen aan een analyse naar de huisstijl. 
+Ontwerpfase...
