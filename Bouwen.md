@@ -1,7 +1,9 @@
 ## Bouw fase
 Navigeer door de bouwfase heen
-- []()
-- []()
+- [Svelte project]()
+- [Waarom Sveltekit?]()
+- [DatoCMS]()
+- [section voorbeeld]()
 
 ### Svelte project
 npm create svelte@latest my-app
