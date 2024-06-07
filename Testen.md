@@ -1,2 +1,18 @@
 # TEST fase
-<img width="1680" alt="Schermafbeelding 2024-06-07 om 19 22 00" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/603c1ce3-a6e2-4d54-a119-da3225bfc6a2">
+Hieronder vind je een paar testen van de vele testen 
+
+
+<img width="539" alt="Schermafbeelding 2024-06-07 om 20 06 48" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/2f99b40d-aa33-465a-b546-f8b59f400390">
+
+
+
+<img width="680" alt="Schermafbeelding 2024-06-07 om 20 04 10" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/50dae898-0344-489e-99ce-7c5699e90b23">
+
+<img width="650" alt="Schermafbeelding 2024-06-07 om 20 07 28" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f225c226-2d27-4561-8df8-253cf2964492">
+<img width="637" alt="Schermafbeelding 2024-06-07 om 20 07 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/a62d1f5a-a7c5-4cef-a308-9aabbfaca129">
+<img width="680" alt="Schermafbeelding 2024-06-07 om 20 04 10" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/afd7dc7e-38ae-42a1-9c92-e2a3d6289ffb">
+
+## Pagespeed insights
+link to test; https://pagespeed.web.dev/analysis/https-impactofficials-project-vercel-app/j1fagl23ns?form_factor=mobile
+<img width="680" alt="Schermafbeelding 2024-06-07 om 20 10 52" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/964d57e2-4073-4592-9904-dbdd4b33838a">
+
