@@ -11,3 +11,10 @@ In de meeting hebben we elkaar leren kennen en elkaar geïnformeerd met wat er t
 De Feedback van hun:
 - Ze hadden dezelfde dag een meeting met andere frontend designers en zagen sneller een samenwerking met mij. Wegens mijn creatieve inzet die ik kan aanbieden en het kunnen developen. Ook waren zij erg positief over het manier van mijn werk. Zo heb ik kunnen praten over hoe FDND te werk gaat. 
 De debriefing heb ik kunnen delen en zijn we elkaar gaan begrijpen van ons gewensten
+
+## IMPACT DESIGN TEAM
+IMPACT bestaat uit een team van 6 leden. Hierin zijn er aparte groepen aangemaakt. Zo heb ik ook deel kunnen maken van het design team. 
+We hebben gekeken naar de huisstijl, verieuwen van de huisstijl, stickers, posters, socials posts, banners, fotostrip ontwerpen, plattegrond ontwerp, draaiboek voor creatives tot aan modellen etc. Het produceren van merch, posters op kwaliteit en het bestellen van bekleding etc. 
+
+<img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/549f5fe4-55fc-4565-8d64-51c431c4588b">
+<img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/2ecd3b18-c459-4760-881c-b6440ff5f57c">
