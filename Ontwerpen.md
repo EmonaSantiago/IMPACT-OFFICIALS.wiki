@@ -56,8 +56,8 @@ Let op:
 - IMPACT huisstijl; Kleuren, font
 - afbeeldingen aesthetic
 
-<img width="429" alt="Schermafbeelding 2024-06-07 om 16 42 15" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/a5c326ac-ee02-4a68-85a3-d388ccded6cd">
-<img width="417" alt="Schermafbeelding 2024-06-07 om 16 49 18" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f519df9d-fded-4a0e-810b-71cba70453fa">
-<img width="498" alt="Schermafbeelding 2024-06-07 om 16 49 36" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/5bedc7f5-3229-4864-bc1d-a4ef9b0fe2c0">
+<img width="529" alt="Schermafbeelding 2024-06-07 om 16 42 15" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/a5c326ac-ee02-4a68-85a3-d388ccded6cd">
+<img width="517" alt="Schermafbeelding 2024-06-07 om 16 49 18" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f519df9d-fded-4a0e-810b-71cba70453fa">
+<img width="598" alt="Schermafbeelding 2024-06-07 om 16 49 36" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/5bedc7f5-3229-4864-bc1d-a4ef9b0fe2c0">
 
 
