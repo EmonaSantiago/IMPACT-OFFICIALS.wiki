@@ -2,6 +2,8 @@
 Navigeer door het ontwerp fase heen
 - [Form applicatie](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Ontwerpen#form-ontwerp-fase)
 - [Main Website applicatie](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Ontwerpen#main-website-ontwerp)
+<img width="487" alt="Schermafbeelding 2024-02-13 om 16 13 02" src="https://github.com/EmonaSantiago/IMPACT-form/assets/90447045/b58a6f35-c614-4138-bdd2-fad7b6e74b5d">
+
 
 ## Form Ontwerp fase
 De eerste opdracht die ik heb gekregen van IMPACT is het werken aan een Aanmeldingsformulier applicatie. Hierin moet ik een bijpassende manier vinden om creatives, modellen en crewleden te laten aanmelden. Hiervoor heb ik gekeken naar mn vorige projecten. Zo kwam ik weer op het idee van het gebruiken van de formspree. Formspree had voordelen die erg toepasselijk zouden zijn. Als het schematisch te kunnen bekijken van de form resultaten. 
