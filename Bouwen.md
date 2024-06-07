@@ -1,4 +1,7 @@
 ## Bouw fase
+Navigeer door de bouwfase heen
+- []()
+- []()
 
 ### Svelte project
 npm create svelte@latest my-app
