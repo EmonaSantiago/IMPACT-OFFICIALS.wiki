@@ -2,7 +2,7 @@
 Navigeer door het ontwerp fase heen
 - [Form applicatie](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Ontwerpen#form-ontwerp-fase)
 - [Main Website applicatie](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Ontwerpen#main-website-ontwerp)
-<img width="487" alt="Schermafbeelding 2024-02-13 om 16 13 02" src="https://github.com/EmonaSantiago/IMPACT-form/assets/90447045/b58a6f35-c614-4138-bdd2-fad7b6e74b5d">
+<img width="287" alt="Schermafbeelding 2024-02-13 om 16 13 02" src="https://github.com/EmonaSantiago/IMPACT-form/assets/90447045/b58a6f35-c614-4138-bdd2-fad7b6e74b5d">
 
 
 ## Form Ontwerp fase
