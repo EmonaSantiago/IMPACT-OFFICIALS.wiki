@@ -21,23 +21,38 @@ Ik heb hiervoor online meetingen gehouden over de huisstijl etc. Ook heb ik vele
 Verder heb ik gewerkt aan het convergeren en divergeren. Met positieve feedback ben ik kunnen starten aan het bouwen van de applicatie. 
 
 
-<img width="349" alt="Schermafbeelding 2024-06-07 om 16 25 30" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/b5587ae9-992a-4d03-ad6e-0a244e72da8f">
-<img width="504" alt="Schermafbeelding 2024-06-07 om 16 27 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/ca7bc1d6-13d4-47b1-a545-8a97938e8a89">
-<img width="924" alt="Schermafbeelding 2024-06-07 om 16 27 24" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/191afa96-9225-4766-97e9-9aa4d6cf9e65">
-<img width="743" alt="Schermafbeelding 2024-06-07 om 16 27 54" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/d74a066f-7420-4a66-873b-13d1c0d7b9ac">
-<img width="618" alt="Schermafbeelding 2024-06-07 om 16 28 14" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/33c29553-e910-47b0-a8e7-3083104f9cdf">
-<img width="561" alt="Schermafbeelding 2024-06-07 om 16 28 42" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/39948966-7e7b-47f3-902c-8c6aa7cb32ec">
-<img width="736" alt="Schermafbeelding 2024-06-07 om 16 29 01" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/42fb2363-7add-4f7b-a415-28c8108c721c">
-<img width="544" alt="Schermafbeelding 2024-06-07 om 16 29 18" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c9aa6c5a-d312-42d1-885a-417f4e781811">
-<img width="1166" alt="Schermafbeelding 2024-06-07 om 16 29 58" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/3729a8b7-08b7-4e4b-bca4-9df39587cac5">
+<img width="249" alt="Schermafbeelding 2024-06-07 om 16 25 30" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/b5587ae9-992a-4d03-ad6e-0a244e72da8f">
+<img width="204" alt="Schermafbeelding 2024-06-07 om 16 27 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/ca7bc1d6-13d4-47b1-a545-8a97938e8a89">
+<img width="224" alt="Schermafbeelding 2024-06-07 om 16 27 24" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/191afa96-9225-4766-97e9-9aa4d6cf9e65">
+<img width="243" alt="Schermafbeelding 2024-06-07 om 16 27 54" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/d74a066f-7420-4a66-873b-13d1c0d7b9ac">
+<img width="218" alt="Schermafbeelding 2024-06-07 om 16 28 14" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/33c29553-e910-47b0-a8e7-3083104f9cdf">
+<img width="261" alt="Schermafbeelding 2024-06-07 om 16 28 42" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/39948966-7e7b-47f3-902c-8c6aa7cb32ec">
+<img width="236" alt="Schermafbeelding 2024-06-07 om 16 29 01" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/42fb2363-7add-4f7b-a415-28c8108c721c">
+<img width="244" alt="Schermafbeelding 2024-06-07 om 16 29 18" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c9aa6c5a-d312-42d1-885a-417f4e781811">
+<img width="266" alt="Schermafbeelding 2024-06-07 om 16 29 58" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/3729a8b7-08b7-4e4b-bca4-9df39587cac5">
 
 
 ## Main website Ontwerp
-<img width="1107" alt="Schermafbeelding 2024-06-07 om 16 41 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0418f9c4-9a24-4a01-80fc-61cc70876e75">
-<img width="1107" alt="Schermafbeelding 2024-06-07 om 16 41 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c8db1a54-8294-442f-979e-470e89074d08">
-<img width="1061" alt="Schermafbeelding 2024-06-07 om 16 41 33" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/97e3a896-5871-4481-b1b0-ff9a0b9b3d51">
-<img width="1129" alt="Schermafbeelding 2024-06-07 om 16 42 15" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/a5c326ac-ee02-4a68-85a3-d388ccded6cd">
-<img width="917" alt="Schermafbeelding 2024-06-07 om 16 49 18" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f519df9d-fded-4a0e-810b-71cba70453fa">
-<img width="998" alt="Schermafbeelding 2024-06-07 om 16 49 36" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/5bedc7f5-3229-4864-bc1d-a4ef9b0fe2c0">
+IMPACT heeft zelf nog nooit eerder gewerkt aan een applicatie. Na het werken aan een form applicatie heb ik sneller een beeld gekregen van hoe de main website er dan uit zal komen te zien. Hiervoor heb ik weer gekeken naar de huisstijl ook naar alle benodigde pagina's. 
+Het IMPACT team heeft kunnen brainstormen en zijn we op vele ideeën gaan komen. 
+
+<img width="307" alt="Schermafbeelding 2024-06-07 om 16 41 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0418f9c4-9a24-4a01-80fc-61cc70876e75">
+<img width="307" alt="Schermafbeelding 2024-06-07 om 16 41 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c8db1a54-8294-442f-979e-470e89074d08">
+<img width="361" alt="Schermafbeelding 2024-06-07 om 16 41 33" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/97e3a896-5871-4481-b1b0-ff9a0b9b3d51">
+
+Main website needed pagina's. 
+- Home pagina; Easy Navigatie, Hero sectie, Upcoming sectie, Instagram sectie, form feedback, footer
+- Timeline; Sectie voor elke milestone, link youtube, link pages fotografen 
+- Creatives; Slide show van gegfilterde creatives
+- Workshops & Merch
+- About us; About IMPACT, IMPACT TEAM
+
+Let op: 
+- IMPACT huisstijl; Kleuren, font
+- afbeeldingen aesthetic
+
+<img width="329" alt="Schermafbeelding 2024-06-07 om 16 42 15" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/a5c326ac-ee02-4a68-85a3-d388ccded6cd">
+<img width="317" alt="Schermafbeelding 2024-06-07 om 16 49 18" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f519df9d-fded-4a0e-810b-71cba70453fa">
+<img width="398" alt="Schermafbeelding 2024-06-07 om 16 49 36" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/5bedc7f5-3229-4864-bc1d-a4ef9b0fe2c0">
 
 
