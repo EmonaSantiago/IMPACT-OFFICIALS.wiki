@@ -1,9 +1,9 @@
 ## Bouw fase
 Navigeer door de bouwfase heen
-- [Svelte project]()
-- [Waarom Sveltekit?]()
-- [DatoCMS]()
-- [section voorbeeld]()
+- [Svelte project](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Bouwen#svelte-project)
+- [Waarom Sveltekit?](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Bouwen#svelte-project)
+- [DatoCMS](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Bouwen#datocms)
+- [section voorbeeld](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Bouwen#datocms)
 
 ### Svelte project
 npm create svelte@latest my-app
