@@ -4,11 +4,20 @@
 De eerste opdracht die ik heb gekregen van IMPACT is het werken aan een Aanmeldingsformulier applicatie. Hierin moet ik een bijpassende manier vinden om creatives, modellen en crewleden te laten aanmelden. Hiervoor heb ik gekeken naar mn vorige projecten. Zo kwam ik weer op het idee van het gebruiken van de formspree. Formspree had voordelen die erg toepasselijk zouden zijn. Als het schematisch te kunnen bekijken van de form resultaten. 
 
 <img width="233" alt="Schermafbeelding 2024-06-07 om 16 11 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0ded0e6c-f056-4232-a2bd-f9e1611ccbfe">
-<img width="446" alt="Schermafbeelding 2024-06-07 om 16 12 04" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/ca869151-e819-421b-aa85-c74976bef37e">
+<img width="263" alt="Schermafbeelding 2024-06-07 om 16 13 08" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/d8d46b0b-b0e7-465d-bd87-e81f7fbd2124">
+<img width="246" alt="Schermafbeelding 2024-06-07 om 16 12 04" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/ca869151-e819-421b-aa85-c74976bef37e">
+
+Voor het creëren van de form heb ik diepe analyse gedaan naar de huisstijl en data van IMPACT. IMPACT heeft zelf nog geen vaste officiele huisstijl en geen documentatie met content vast staan. Dus ben ik zelf actief op zoek gegaan. 
+
+Ik heb hiervoor online meetingen gehouden over de huisstijl etc. Ook heb ik vele varianten kunnen presenteren aan de opdrachtgever. De opdrachtgever heeft mij ook kunnen helpen te komen op een uiteindelijke conclusie. 
+
 <img width="287" alt="Schermafbeelding 2024-06-07 om 16 12 16" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/a31d5a5a-fa1b-44c4-8090-1c3c5bc8396e">
-<img width="363" alt="Schermafbeelding 2024-06-07 om 16 13 08" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/d8d46b0b-b0e7-465d-bd87-e81f7fbd2124">
-<img width="387" alt="Schermafbeelding 2024-06-07 om 16 12 29" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/b2fdd402-e58d-43c4-a7f3-55fb4210540e">
-<img width="357" alt="Schermafbeelding 2024-06-07 om 16 12 42" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/750d1368-7902-483d-8eaa-3e1b7f19ac98">
+<img width="287" alt="Schermafbeelding 2024-06-07 om 16 12 29" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/b2fdd402-e58d-43c4-a7f3-55fb4210540e">
+<img width="257" alt="Schermafbeelding 2024-06-07 om 16 12 42" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/750d1368-7902-483d-8eaa-3e1b7f19ac98">
+
+Verder heb ik gewerkt aan het convergeren en divergeren. Met positieve feedback ben ik kunnen starten aan het bouwen van de applicatie. 
+
+
 <img width="349" alt="Schermafbeelding 2024-06-07 om 16 25 30" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/b5587ae9-992a-4d03-ad6e-0a244e72da8f">
 <img width="504" alt="Schermafbeelding 2024-06-07 om 16 27 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/ca7bc1d6-13d4-47b1-a545-8a97938e8a89">
 <img width="924" alt="Schermafbeelding 2024-06-07 om 16 27 24" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/191afa96-9225-4766-97e9-9aa4d6cf9e65">
