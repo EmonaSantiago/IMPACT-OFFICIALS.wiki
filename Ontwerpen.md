@@ -31,6 +31,11 @@ Verder heb ik gewerkt aan het convergeren en divergeren. Met positieve feedback 
 <img width="244" alt="Schermafbeelding 2024-06-07 om 16 29 18" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c9aa6c5a-d312-42d1-885a-417f4e781811">
 <img width="266" alt="Schermafbeelding 2024-06-07 om 16 29 58" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/3729a8b7-08b7-4e4b-bca4-9df39587cac5">
 
+Feedback punten:
+- Een form; Uiteindelijk hebben we gekozen om van een navigatie home pagina te kunnen gaan navigeren naar 1/3 formen. Zo kunnen we de Creatives, Modellen en crewleden beter scheiden.
+- Kritisch bekijken van de form labels. 
+- Werken aan het makkelijk en begrijpelijk houden van de aplicatie. Alle ongenodigde punten weghouden. 
+
 
 ## Main website Ontwerp
 IMPACT heeft zelf nog nooit eerder gewerkt aan een applicatie. Na het werken aan een form applicatie heb ik sneller een beeld gekregen van hoe de main website er dan uit zal komen te zien. Hiervoor heb ik weer gekeken naar de huisstijl ook naar alle benodigde pagina's. 
