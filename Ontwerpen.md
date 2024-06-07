@@ -7,5 +7,15 @@
 <img width="363" alt="Schermafbeelding 2024-06-07 om 16 13 08" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/d8d46b0b-b0e7-465d-bd87-e81f7fbd2124">
 <img width="387" alt="Schermafbeelding 2024-06-07 om 16 12 29" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/b2fdd402-e58d-43c4-a7f3-55fb4210540e">
 <img width="357" alt="Schermafbeelding 2024-06-07 om 16 12 42" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/750d1368-7902-483d-8eaa-3e1b7f19ac98">
+<img width="949" alt="Schermafbeelding 2024-06-07 om 16 25 30" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/b5587ae9-992a-4d03-ad6e-0a244e72da8f">
+<img width="504" alt="Schermafbeelding 2024-06-07 om 16 27 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/ca7bc1d6-13d4-47b1-a545-8a97938e8a89">
+<img width="924" alt="Schermafbeelding 2024-06-07 om 16 27 24" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/191afa96-9225-4766-97e9-9aa4d6cf9e65">
+<img width="743" alt="Schermafbeelding 2024-06-07 om 16 27 54" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/d74a066f-7420-4a66-873b-13d1c0d7b9ac">
+<img width="618" alt="Schermafbeelding 2024-06-07 om 16 28 14" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/33c29553-e910-47b0-a8e7-3083104f9cdf">
+<img width="561" alt="Schermafbeelding 2024-06-07 om 16 28 42" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/39948966-7e7b-47f3-902c-8c6aa7cb32ec">
+<img width="736" alt="Schermafbeelding 2024-06-07 om 16 29 01" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/42fb2363-7add-4f7b-a415-28c8108c721c">
+<img width="544" alt="Schermafbeelding 2024-06-07 om 16 29 18" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c9aa6c5a-d312-42d1-885a-417f4e781811">
+<img width="1166" alt="Schermafbeelding 2024-06-07 om 16 29 58" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/3729a8b7-08b7-4e4b-bca4-9df39587cac5">
+
 
 ## Main website Ontwerp
