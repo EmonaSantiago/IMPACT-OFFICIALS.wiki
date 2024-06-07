@@ -41,9 +41,9 @@ Feedback punten:
 IMPACT heeft zelf nog nooit eerder gewerkt aan een applicatie. Na het werken aan een form applicatie heb ik sneller een beeld gekregen van hoe de main website er dan uit zal komen te zien. Hiervoor heb ik weer gekeken naar de huisstijl ook naar alle benodigde pagina's. 
 Het IMPACT team heeft kunnen brainstormen en zijn we op vele ideeën gaan komen. 
 
-<img width="307" alt="Schermafbeelding 2024-06-07 om 16 41 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0418f9c4-9a24-4a01-80fc-61cc70876e75">
-<img width="307" alt="Schermafbeelding 2024-06-07 om 16 41 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c8db1a54-8294-442f-979e-470e89074d08">
-<img width="361" alt="Schermafbeelding 2024-06-07 om 16 41 33" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/97e3a896-5871-4481-b1b0-ff9a0b9b3d51">
+<img width="507" alt="Schermafbeelding 2024-06-07 om 16 41 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0418f9c4-9a24-4a01-80fc-61cc70876e75">
+<img width="507" alt="Schermafbeelding 2024-06-07 om 16 41 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c8db1a54-8294-442f-979e-470e89074d08">
+<img width="501" alt="Schermafbeelding 2024-06-07 om 16 41 33" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/97e3a896-5871-4481-b1b0-ff9a0b9b3d51">
 
 Main website needed pagina's. 
 - Home pagina; Easy Navigatie, Hero sectie, Upcoming sectie, Instagram sectie, form feedback, footer
