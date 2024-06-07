@@ -24,6 +24,9 @@ Het werken met de DATOCMS was erg fijn. Ik heb de teamleden van IMPACT het CMS k
 - CDA playground; de content delivery API. Hierin vind ik MyQuery waarin ik de bepaalde data kan noemen. 
 - .env ; noteer ik de API Token (Readonly token). 
 
+<img width="1680" alt="Schermafbeelding 2024-06-07 om 19 32 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/6ec4db2c-466b-46d1-8bf9-40ecc65425a6">
+
+
 ### Deployen van project
 - Vercel
 - domein namen; Transip, STRATO
