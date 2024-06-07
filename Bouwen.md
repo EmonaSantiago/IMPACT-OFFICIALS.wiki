@@ -9,14 +9,42 @@ npm install
 
 npm run dev
 
+**Waarom Sveltekit?**
+Ik heb eerder gewerkt met Sveltekit. SvelteKit is een modern web framework dat populair wordt vanwege zijn efficiëntie en ontwikkelaarsvriendelijke aanpak.
+
+**- Performance;**
+
+snellere laadtijden en betere prestaties
+
+**- Developer Experience**
+
+Svelte heeft een eenvoudige syntaxis die gemakkelijk te leren is, vooral voor ontwikkelaars die al bekend zijn met JavaScript en moderne frameworks. 
+
+**- Flexibiliteit**
+
+SvelteKit biedt een ingebouwd, op bestandsysteem gebaseerd routingsysteem dat eenvoudig is. Ook ondersteunt Sveltekit meerdere deployment targets.
+
+**- Volledige stack mogelijkheden**
+
+Server-side rendering (SSR): SvelteKit biedt ingebouwde ondersteuning voor SSR, wat kan helpen bij SEO en prestaties.
+
+Statische site generation (SSG): Voor contentrijke sites biedt SvelteKit de mogelijkheid om statische sites te genereren.
+
+**- Integraties**
+
+SvelteKit integreert goed met andere tools en services zoals Vercel, Netlify, en verschillende CMS-systemen.
+
+**- Toekomstgericht (IMPACT is een groeiend bedrijf)**
+
+Modern JavaScript: SvelteKit maakt gebruik van de nieuwste JavaScript-functionaliteiten en best practices, waardoor je project toekomstbestendig is.
+
+Progressieve verbetering: SvelteKit ondersteunt progressieve webapplicaties (PWA's) en maakt het eenvoudig om features zoals offline ondersteuning toe te voegen.
+
 ### DatoCMS
 CMS moet snel zijn, efficiënt en meegroeien. 
 De headless architectuur biedt ons veel flexibiliteit, bovendien is DatoCMS erg intuïtief en gebruiksvriendelijk.” De headless architectuur biedt ons veel flexibiliteit, bovendien is DatoCMS erg intuïtief en gebruiksvriendelijk.
 
 Het werken met de DATOCMS was erg fijn. Ik heb de teamleden van IMPACT het CMS kunnen uitleggen. Erg gebruiksvriendelijk en georganiseerd.
-
-
-<img width="195" alt="Schermafbeelding 2024-06-07 om 19 33 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/e94da936-db5e-4c80-9520-aea17f63d7dc">
 
 ``` 
 
@@ -35,6 +63,8 @@ Het werken met de DATOCMS was erg fijn. Ik heb de teamleden van IMPACT het CMS k
         </div>
       </div>
 ```
+
+<img width="195" alt="Schermafbeelding 2024-06-07 om 19 33 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/e94da936-db5e-4c80-9520-aea17f63d7dc">
 
 **DATO CMS**
 - start project
