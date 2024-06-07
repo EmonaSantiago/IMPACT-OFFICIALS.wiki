@@ -65,6 +65,8 @@ Het werken met de DATOCMS was erg fijn. Ik heb de teamleden van IMPACT het CMS k
 ```
 
 <img width="195" alt="Schermafbeelding 2024-06-07 om 19 33 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/e94da936-db5e-4c80-9520-aea17f63d7dc">
+<img width="880" alt="Schermafbeelding 2024-06-07 om 20 04 10" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/75c70a1f-8beb-48fa-8130-4d98f163dfd7">
+
 
 **DATO CMS**
 - start project
