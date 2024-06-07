@@ -77,3 +77,21 @@ Deze gebruikers kunnen variëren van opkomende talenten die op zoek zijn naar ee
 Daarnaast kunnen potentiële bezoekers van de expositie en modeshow ook eindgebruikers van de website zijn. Zij kunnen de website gebruiken om meer informatie te vinden over de evenementen, zoals data, locaties, deelnemende artiesten en ontwerpers, en om eventuele tickets te kopen of zich aan te melden voor deelname.
 
 Kortom, de eindgebruikers van de website van IMPACT zijn een diverse groep mensen met een gedeelde passie voor creativiteit en kunst, die de website gebruiken als een bron van inspiratie, informatie en mogelijkheden binnen de creatieve gemeenschap.
+
+## MoSCoW
+**Must**
+- Aanmedlings formulier Creatives
+- Main website
+- Home page
+- Upcoming news
+- Creatives page
+- About us
+- Timeline page
+
+**Should**
+- IMPACTOFFICIALS.com domain name
+
+**Could**
+- Instagram Live Sectie
+
+**Would**
