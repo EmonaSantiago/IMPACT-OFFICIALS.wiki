@@ -16,6 +16,7 @@ Voor het creëren van de form heb ik diepe analyse gedaan naar de huisstijl en d
 
 Ik heb hiervoor online meetingen gehouden over de huisstijl etc. Ook heb ik vele varianten kunnen presenteren aan de opdrachtgever. De opdrachtgever heeft mij ook kunnen helpen te komen op een uiteindelijke conclusie. 
 
+### Figma ontwerpen
 <img width="287" alt="Schermafbeelding 2024-06-07 om 16 12 16" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/a31d5a5a-fa1b-44c4-8090-1c3c5bc8396e">
 <img width="287" alt="Schermafbeelding 2024-06-07 om 16 12 29" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/b2fdd402-e58d-43c4-a7f3-55fb4210540e">
 <img width="257" alt="Schermafbeelding 2024-06-07 om 16 12 42" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/750d1368-7902-483d-8eaa-3e1b7f19ac98">
