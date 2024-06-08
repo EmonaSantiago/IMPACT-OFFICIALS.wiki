@@ -1,4 +1,5 @@
 ### Start IMPACT project
+### Opdrachtgever meeting
 - 11 februari 2024 
 Meeting 01 met de opdrachtgever.
 
@@ -12,7 +13,10 @@ De Feedback van hun:
 - Ze hadden dezelfde dag een meeting met andere frontend designers en zagen sneller een samenwerking met mij. Wegens mijn creatieve inzet die ik kan aanbieden en het kunnen developen. Ook waren zij erg positief over het manier van mijn werk. Zo heb ik kunnen praten over hoe FDND te werk gaat. 
 De debriefing heb ik kunnen delen en zijn we elkaar gaan begrijpen van ons gewensten
 
-## IMPACT DESIGN TEAM
+### Team standups
+
+
+### IMPACT DESIGN TEAM
 IMPACT bestaat uit een team van 6 leden. Hierin zijn er aparte groepen aangemaakt. Zo heb ik ook deel kunnen maken van het design team. 
 We hebben gekeken naar de huisstijl, verieuwen van de huisstijl, stickers, posters, socials posts, banners, fotostrip ontwerpen, plattegrond ontwerp, draaiboek voor creatives tot aan modellen etc. Het produceren van merch, posters op kwaliteit en het bestellen van bekleding etc. 
 
