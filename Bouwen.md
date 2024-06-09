@@ -84,7 +84,7 @@ Het werken met de DATOCMS was erg fijn. Ik heb de teamleden van IMPACT het CMS k
 
 <img width="1680" alt="Schermafbeelding 2024-06-07 om 19 32 06" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/6ec4db2c-466b-46d1-8bf9-40ecc65425a6">
 
-### Formspree
+### Form applicatie 
 
 
 ### Deployen van project
