@@ -1,5 +1,24 @@
 ### Start IMPACT project
+Navigeer door de BTS van het **IMPACT project** heen
+- [IMPACT TEAM]()
+- [debriefing]()
+- [Mijn Taken]()
+- [Team standups]()
+- [DESIGN team]()
+- [Presentaties]()
+***
 ### TEAM IMPACT
+Team IMPACT bestaat uit 7 leden
+- **Emona Santiago** (ik) : Frontend designer & developer
+- Chezka Maligaya: Founder & Creative Director
+- Joan Manzo: Event Project Manager
+- Lawrence Goco: Event Coordinator 
+- Senna Wezzink: Head of Socials
+- Joy Amo: Head of Design
+- Aaron Willemsen: Head of Finance + Photographer
+<img width="569" alt="Schermafbeelding 2024-06-10 om 13 54 50" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/056e7da9-b7e2-455d-90cc-08332e374839">
+
+## Debriefingen
 ### Opdrachtgever meeting
 - 11 februari 2024 
 Meeting 01 met de opdrachtgever.
@@ -13,6 +32,55 @@ In de meeting hebben we elkaar leren kennen en elkaar geïnformeerd met wat er t
 De Feedback van hun:
 - Ze hadden dezelfde dag een meeting met andere frontend designers en zagen sneller een samenwerking met mij. Wegens mijn creatieve inzet die ik kan aanbieden en het kunnen developen. Ook waren zij erg positief over het manier van mijn werk. Zo heb ik kunnen praten over hoe FDND te werk gaat. 
 De debriefing heb ik kunnen delen en zijn we elkaar gaan begrijpen van ons gewensten
+[De debriefing](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Analyseren#debriefing)
+
+### Camera man debriefing
+- Zaterdag 11 mei 16:00 Call
+- Dominique Karreman
+- 19
+- Tel: 065..
+- Bedrijfs email: dkvisuals.info@gmail.com
+- Socials: @_dkvisuals
+
+**Meeting voorbereiding**
+- Stel jezelf voor
+- Vertel over het Team
+- Wat is IMPACT
+
+- Camera man (interviews)
+- 1 juni 15:00-20:00
+- Amsterdam The Style Outlets, SugarCity Ring 1, 1165 PB Halfweg
+- Crew bandje
+
+Short clips (tiktok, instagram etc) 
+
+- BTS crew check
+- Fit checks
+- Creatives interviewen
+
+“wat voor IMPACT laat jij achter?” 
+
+- Rondlopen op het Evenement
+- bezoekers interviewen
+
+“Welke Creative heeft jou tot nu toe echt een IMPACT gegeven?”
+
+“Heb jij iemand gespot die een IMPACTVOLLE uitstraling geeft?”
+
+- Spelletjes
+
+“Noem 3 creatives op”
+
+- interviewen
+
+“Heb jij een secret talent?”
+
+- Kun je goed samenwerken met andere? Ahmad 180K
+- Hoelang werk je al als cameraman?
+- Welke soorten camera's en apparatuur ben je bekend mee?
+- Heb je ervaring met het werken in verschillende lichtomstandigheden? Garage
+- Heb je ideeën of suggesties voor ons project?
+
 
 ### Team standups
 
