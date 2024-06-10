@@ -86,23 +86,33 @@ Short clips (tiktok, instagram etc)
 
 
 ### Team standups
-<img width="284" alt="Schermafbeelding 2024-06-10 om 14 20 28" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/61b981da-71e3-4bd4-8670-a755fc390b80">
-<img width="289" alt="Schermafbeelding 2024-06-10 om 14 20 44 1" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/9ae074e2-be71-43f1-b2f5-e0155ba638bd">
-<img width="227" alt="Schermafbeelding 2024-06-10 om 14 21 12" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/fe49b4b4-4501-43ce-9dc9-7126d5492b3d">
+Team IMPACT hield dagelijks updates en reviews, zowel online als tijdens fysieke standups. In de meetings bespraken we elkaars werk, gaven feedback en hielpen elkaar.
+<img width="184" alt="Schermafbeelding 2024-06-10 om 14 20 28" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/61b981da-71e3-4bd4-8670-a755fc390b80">
+<img width="189" alt="Schermafbeelding 2024-06-10 om 14 20 44 1" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/9ae074e2-be71-43f1-b2f5-e0155ba638bd">
 <img width="203" alt="Schermafbeelding 2024-06-10 om 14 21 31" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c392c878-339c-438d-a182-11a4c4160b78">
+<img width="373" alt="Schermafbeelding 2024-06-10 om 14 47 11" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/7408e82d-ea3d-4269-be84-24dbf5131f56">
+<img width="208" alt="Schermafbeelding 2024-06-10 om 14 47 24" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/5543e89a-35a6-4b23-82a1-329b56fe26de">
+<img width="271" alt="Schermafbeelding 2024-06-10 om 14 46 45" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f3ac43b9-0cc7-4778-8ba2-6d9c3669c97c">
+
+
 
 ### IMPACT DESIGN TEAM
-IMPACT bestaat uit een team van 6 leden. Hierin zijn er aparte groepen aangemaakt. Zo heb ik ook deel kunnen maken van het design team. 
-We hebben gekeken naar de huisstijl, verieuwen van de huisstijl, stickers, posters, socials posts, banners, fotostrip ontwerpen, plattegrond ontwerp, draaiboek voor creatives tot aan modellen etc. Het produceren van merch, posters op kwaliteit en het bestellen van bekleding etc. 
-<img width="553" alt="Schermafbeelding 2024-06-10 om 14 20 57" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/41bf8073-ca7c-411d-8c1c-fe814d74b188">
-
-
-
+IMPACT bestaat uit een team van 7 leden. Hierin zijn er aparte groepen aangemaakt. Zo heb ik ook deel kunnen maken van het design team. 
+We hebben gekeken naar de huisstijl, verieuwen van de huisstijl, stickers, posters, socials posts, banners, fotostrip ontwerpen, plattegrond ontwerp, draaiboek voor creatives tot aan modellen etc. Het produceren van merch, posters op kwaliteit en het bestellen van bekleding etc.
+ 
+<img width="200" alt="Schermafbeelding 2024-06-10 om 14 20 57" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/41bf8073-ca7c-411d-8c1c-fe814d74b188"> 
+<img width="200" alt="Schermafbeelding 2024-06-10 om 14 46 21" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c1e0a362-90ea-402e-a9e9-41e669ea0671">
+<img width="200" alt="Schermafbeelding 2024-06-10 om 14 46 03" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/ed3898bc-f36c-4137-8831-7a1a5623d44f">
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/549f5fe4-55fc-4565-8d64-51c431c4588b">
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/2ecd3b18-c459-4760-881c-b6440ff5f57c">
-
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/9ebbc8e5-49f9-4b1e-94a3-5daadda91e45">
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/efd48c8c-cbb4-47b6-a751-fc0d467fd8e4">
 <img width="356" alt="Schermafbeelding 2024-06-07 om 19 06 03" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f04bbe3d-832a-4320-8b18-804fa4106a11">
+<img width="919" alt="Schermafbeelding 2024-06-10 om 15 00 20" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f7928171-2da8-44c6-8190-5435e86e935d">
+<img width="573" alt="Schermafbeelding 2024-06-10 om 15 00 32" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/daf6da21-2364-46bd-a116-9b33f759182c">
+
 
 ### Presentaties
+<img width="453" alt="Schermafbeelding 2024-06-10 om 14 46 56" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0aa0dd2c-e3a7-4f8b-888a-917f393da018">
+<img width="479" alt="Schermafbeelding 2024-06-10 om 14 46 34" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0722b9cc-62c1-423e-95ad-ca2400851788">
+
