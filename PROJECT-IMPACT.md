@@ -2,10 +2,14 @@
 Navigeer door de BTS van het **IMPACT project** heen
 - [IMPACT TEAM]()
 - [debriefing]()
-- [Mijn Taken]()
 - [Team standups]()
-- [DESIGN team]()
 - [Presentaties]()
+- [Mijn Taken]()
+- [DESIGN team]()
+- [Shootday]()
+- [Team uitje]()
+- [Performance]()
+- [Evenement 1/06]()
 ***
 ### TEAM IMPACT
 Team IMPACT bestaat uit 7 leden. Ook al zijn we een divers team, we leren van elkaar en werken goed samen aan oplossingen. We brengen verschillende ideeën samen, helpt met creativiteit en zorgt voor betere oplossingen.
@@ -87,6 +91,7 @@ Short clips (tiktok, instagram etc)
 
 ### Team standups
 Team IMPACT hield dagelijks updates en reviews, zowel online als tijdens fysieke standups. In de meetings bespraken we elkaars werk, gaven feedback en hielpen elkaar.
+
 <img width="184" alt="Schermafbeelding 2024-06-10 om 14 20 28" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/61b981da-71e3-4bd4-8670-a755fc390b80">
 <img width="189" alt="Schermafbeelding 2024-06-10 om 14 20 44 1" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/9ae074e2-be71-43f1-b2f5-e0155ba638bd">
 <img width="203" alt="Schermafbeelding 2024-06-10 om 14 21 31" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c392c878-339c-438d-a182-11a4c4160b78">
@@ -108,11 +113,13 @@ We hebben gekeken naar de huisstijl, verieuwen van de huisstijl, stickers, poste
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/9ebbc8e5-49f9-4b1e-94a3-5daadda91e45">
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/efd48c8c-cbb4-47b6-a751-fc0d467fd8e4">
 <img width="356" alt="Schermafbeelding 2024-06-07 om 19 06 03" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f04bbe3d-832a-4320-8b18-804fa4106a11">
-<img width="919" alt="Schermafbeelding 2024-06-10 om 15 00 20" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f7928171-2da8-44c6-8190-5435e86e935d">
-<img width="573" alt="Schermafbeelding 2024-06-10 om 15 00 32" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/daf6da21-2364-46bd-a116-9b33f759182c">
+<img width="219" alt="Schermafbeelding 2024-06-10 om 15 00 20" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/f7928171-2da8-44c6-8190-5435e86e935d">
+<img width="273" alt="Schermafbeelding 2024-06-10 om 15 00 32" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/daf6da21-2364-46bd-a116-9b33f759182c">
 
 
 ### Presentaties
+Tijdens de meetings hielden we meestal sprint reviews, waarin we presenteerden waaraan we die week hadden gewerkt. Ik liet mijn ontwerpen zien en legde de keuzes uit die ik had gemaakt. Ook presenteerde ik wat code en het CMS.
+
 <img width="453" alt="Schermafbeelding 2024-06-10 om 14 46 56" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0aa0dd2c-e3a7-4f8b-888a-917f393da018">
 <img width="479" alt="Schermafbeelding 2024-06-10 om 14 46 34" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0722b9cc-62c1-423e-95ad-ca2400851788">
 
