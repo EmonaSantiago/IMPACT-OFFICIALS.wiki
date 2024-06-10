@@ -8,7 +8,7 @@ Navigeer door de BTS van het **IMPACT project** heen
 - [Presentaties]()
 ***
 ### TEAM IMPACT
-Team IMPACT bestaat uit 7 leden
+Team IMPACT bestaat uit 7 leden. Ook al zijn we een divers team, we leren van elkaar en werken goed samen aan oplossingen. We brengen verschillende ideeën samen, helpt met creativiteit en zorgt voor betere oplossingen.
 - **Emona Santiago** (ik) : Frontend designer & developer
 - Chezka Maligaya: Founder & Creative Director
 - Joan Manzo: Event Project Manager
@@ -34,7 +34,10 @@ De Feedback van hun:
 De debriefing heb ik kunnen delen en zijn we elkaar gaan begrijpen van ons gewensten
 [De debriefing](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Analyseren#debriefing)
 
+
+
 ### Camera man debriefing
+Als lid van het IMPACT-team heb ik gemerkt dat het werkproces niet alleen om de applicatie draaide. Tijdens de shootday ontdekte ik een nieuwe vaardigheid: ik ben goed in sociaal werken en het maken van nieuwe connecties. Daarom kreeg ik de taak om op het evenement samen met de cameraman rond te lopen. Mijn taak was om camera creatives aan te spreken en om een samenwerking te vragen. Hiervoor moest ik verschillende debriefings voorbereiden. 
 - Zaterdag 11 mei 16:00 Call
 - Dominique Karreman
 - 19
@@ -83,11 +86,17 @@ Short clips (tiktok, instagram etc)
 
 
 ### Team standups
-
+<img width="284" alt="Schermafbeelding 2024-06-10 om 14 20 28" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/61b981da-71e3-4bd4-8670-a755fc390b80">
+<img width="289" alt="Schermafbeelding 2024-06-10 om 14 20 44 1" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/9ae074e2-be71-43f1-b2f5-e0155ba638bd">
+<img width="227" alt="Schermafbeelding 2024-06-10 om 14 21 12" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/fe49b4b4-4501-43ce-9dc9-7126d5492b3d">
+<img width="203" alt="Schermafbeelding 2024-06-10 om 14 21 31" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/c392c878-339c-438d-a182-11a4c4160b78">
 
 ### IMPACT DESIGN TEAM
 IMPACT bestaat uit een team van 6 leden. Hierin zijn er aparte groepen aangemaakt. Zo heb ik ook deel kunnen maken van het design team. 
 We hebben gekeken naar de huisstijl, verieuwen van de huisstijl, stickers, posters, socials posts, banners, fotostrip ontwerpen, plattegrond ontwerp, draaiboek voor creatives tot aan modellen etc. Het produceren van merch, posters op kwaliteit en het bestellen van bekleding etc. 
+<img width="553" alt="Schermafbeelding 2024-06-10 om 14 20 57" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/41bf8073-ca7c-411d-8c1c-fe814d74b188">
+
+
 
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/549f5fe4-55fc-4565-8d64-51c431c4588b">
 <img width="200" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/2ecd3b18-c459-4760-881c-b6440ff5f57c">
