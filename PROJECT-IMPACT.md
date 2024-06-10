@@ -29,7 +29,7 @@ Meeting 01 met de opdrachtgever.
 
 Voor de start van het project heb ik een online meeting gehouden met de opdrachtgever en een IMPACT teamlid. Voor de meeting heb ik een debriefing voorbereid en ben ik zelf een analyse gaan doen om te kijken of ik geschikt ben voor het project. 
 
-<img width="400" alt="Schermafbeelding 2024-06-07 om 15 36 56" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/7ebafba8-c464-4625-837b-ce96df58904b">
+<img width="200" alt="Schermafbeelding 2024-06-07 om 15 36 56" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/7ebafba8-c464-4625-837b-ce96df58904b">
 <img width="280" alt="Schermafbeelding 2024-06-07 om 15 37 47" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/849b4521-69fb-4776-86d1-cebc47d8308d">
 
 In de meeting hebben we elkaar leren kennen en elkaar geïnformeerd met wat er te wachten staat. Zo heb ik belangrijke punten kunnen bespreken als wat ik hun kan aanbieden en must haves etc besproken. 
@@ -123,3 +123,6 @@ Tijdens de meetings hielden we meestal sprint reviews, waarin we presenteerden w
 <img width="453" alt="Schermafbeelding 2024-06-10 om 14 46 56" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0aa0dd2c-e3a7-4f8b-888a-917f393da018">
 <img width="479" alt="Schermafbeelding 2024-06-10 om 14 46 34" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/0722b9cc-62c1-423e-95ad-ca2400851788">
 
+### Shootday
+### Performance 
+### Eventday 1/06
