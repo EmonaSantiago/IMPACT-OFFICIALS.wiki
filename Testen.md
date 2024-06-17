@@ -1,5 +1,4 @@
 # TEST fase
-Hieronder vind je een paar testen van de vele testen 
 
 
 <img width="539" alt="Schermafbeelding 2024-06-07 om 20 06 48" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/2f99b40d-aa33-465a-b546-f8b59f400390">
