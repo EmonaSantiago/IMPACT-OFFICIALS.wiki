@@ -32,3 +32,26 @@ link to test; https://pagespeed.web.dev/analysis/https-impactofficials-project-v
 <img width="571" alt="Schermafbeelding 2024-06-07 om 23 46 26" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/2b1ec59a-eb2a-4c90-877b-12c4411a831d">
 <img width="480" alt="Schermafbeelding 2024-06-07 om 23 46 04" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/914e4d19-2090-42ac-b027-1cb06e10e8bb">
 
+## Form variaties
+
+### Versie 1
+
+<img width="351" alt="Schermafbeelding 2024-06-17 om 15 06 43" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/760dbbea-0fcd-43ed-93af-a274896532ab">
+<img width="360" alt="Schermafbeelding 2024-06-17 om 15 07 04" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/1e977d99-333e-43fa-9fb3-3573aa618702">
+
+### Versie 2
+
+<img width="354" alt="Schermafbeelding 2024-06-17 om 15 08 45" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/04d0769a-cc0e-4d0f-b554-7485c700ebd7">
+<img width="346" alt="Schermafbeelding 2024-06-17 om 15 09 10" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/6ee377c6-258d-4ec3-976a-dd48497335a3">
+
+### Versie 3
+
+<img width="374" alt="Schermafbeelding 2024-06-17 om 15 10 57" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/56cecc3e-a09f-4368-af43-df6cb43e84bc">
+<img width="387" alt="Schermafbeelding 2024-06-17 om 15 11 25" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/9c7d1e07-2cc7-4f2c-a849-5c6d9170fc1e">
+<img width="380" alt="Schermafbeelding 2024-06-17 om 15 11 09" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/62b7a395-1a40-446f-84a8-a7f2513ca545">
+
+### Versie 4
+
+<img width="375" alt="Schermafbeelding 2024-06-17 om 15 13 55" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/17b03c75-38c1-4aca-b66a-77863d0beac2">
+<img width="376" alt="Schermafbeelding 2024-06-17 om 15 14 07" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/ac1485a4-14a8-4c8c-a13f-41f599ed980b">
+<img width="377" alt="Schermafbeelding 2024-06-17 om 15 14 37" src="https://github.com/EmonaSantiago/IMPACT-OFFICIALS/assets/90447045/e1f404ed-7a9c-4a4d-8aac-e044cf561420">
