@@ -106,4 +106,4 @@ Kortom, de eindgebruikers van de website van IMPACT zijn een diverse groep mense
 
 ## Planning
 IMPACT heeft nog nooit eerder een applicatie gehad dus ben ik gelijk begonnen aan een analyse naar de huisstijl. 
-Ontwerpfase...
+[Ontwerpfase...](https://github.com/EmonaSantiago/IMPACT-OFFICIALS/wiki/Ontwerpen)
